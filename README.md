@@ -1,5 +1,7 @@
 # Newsgroup Text Classifier
 
+**Live demo:** [newsgroup-classifier-by-sam.streamlit.app](https://newsgroup-classifier-by-sam.streamlit.app/)
+
 A Streamlit app that sorts text into one of four topics and compares two ways of turning text into features: **word counts** and **TF-IDF**.
 
 Built with Python, scikit-learn, pandas and Streamlit.
